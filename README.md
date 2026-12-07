@@ -1,4 +1,12 @@
-# <img src="icons/wave.svg" alt="wave" height="28" /> Hey, I'm FLevy04 <img src="icons/coffee.svg" alt="coffee" height="28" />
+---
+<p align="Center">
+ <img src="icons/catgif.gif" alt="a cozy little gif" width="320" /> 
+</p>
+
+
+---
+
+# <img src="icons/wave.svg" alt="wave" height="28" /> Hey, I'm FLevy <img src="icons/coffee.svg" alt="coffee" height="28" />
 
 > A curious little creature who can't stop learning absolutely everything. I love building or bending existing tools to fit my own weirdly specific needs. Yep, I'm the type to reinvent the wheel. (Mostly on purpose.) When I'm not coding, I'm usually drawing, messing around in 3D, or these days learning Live2D rigging in Cubism. Oh, and I'm a VTuber who lives to livestream on YouTube.
 
@@ -35,9 +43,5 @@
 
 - <img src="icons/envelope.svg" alt="email" height="18" /> **Email:** `contact@flevy.my.id`
 - <img src="icons/chat.svg" alt="discord" height="18" /> **Discord:** `@f_levy`
-
----
-
-<img src="icons/catgif.gif" alt="a cozy little gif" width="320" />
 
 ---
