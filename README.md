@@ -1,6 +1,6 @@
 ---
 <p align="Center">
- <img src="icons/catgif.gif" alt="a cozy little gif" width="320" /> 
+ <img src="https://media1.tenor.com/m/NtacLuip5QkAAAAC/hi-black-cat.gif" alt="a cozy little gif" width="320" /> 
 </p>
 
 
